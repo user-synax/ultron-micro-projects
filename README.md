@@ -9,7 +9,9 @@
 
 [![Year](https://img.shields.io/badge/YEAR-2027-18181b?style=for-the-badge)](#the-mission)
 [![Launch](https://img.shields.io/badge/LAUNCH-JAN_01-7c3aed?style=for-the-badge)](#mission-control)
+<!-- ultron:badge:start -->
 [![Progress](https://img.shields.io/badge/SHIPPED-0%2F52-64748b?style=for-the-badge)](#mission-control)
+<!-- ultron:badge:end -->
 [![Build in public](https://img.shields.io/badge/BUILD-IN_PUBLIC-0891b2?style=for-the-badge)](https://github.com/user-synax/ultron-micro-projects/commits/main/)
 
 [Roadmap](#2027-roadmap) · [Engineering workflow](#engineering-workflow) · [Repository structure](#repository-structure) · [About me](#about-me)
@@ -30,16 +32,18 @@ Each mission has a distinct technical objective, a seven-day timebox, and a port
 
 <div align="center">
 
-| Projects shipped | Engineering tracks | Weekly budget | Target practice |
+<!-- ultron:summary:start -->
+| Projects shipped | In progress | Deferred | Target practice |
 | :---: | :---: | :---: | :---: |
-| **0 / 52** | **5** | **13h** | **676h** |
+| **0 / 52** | **0** | **0** | **676h** |
 
-`░░░░░░░░░░░░░░░░░░░░` **0% complete**
+`░░░░░░░░░░░░░░░░░░░░` **0% shipped** · 5 disciplines · 13h/week
+<!-- ultron:summary:end -->
 
 </div>
 
 > [!NOTE]
-> **Pre-launch:** The roadmap is prepared. Development begins on January 1, 2027. All projects are currently planned, not completed. The final mission ends December 30, with December 31 reserved for an annual retrospective.
+> **Schedule:** Development begins on January 1, 2027. The final mission ends December 30, with December 31 reserved for an annual retrospective.
 
 ## Engineering tracks
 
@@ -62,19 +66,19 @@ Each mission has a distinct technical objective, a seven-day timebox, and a port
 
 | ID | Project | Track | What I'll build | Core concepts | Status |
 | :-- | :-- | :--: | :-- | :-- | :--: |
-| UL-01 | **Throttle** ★ | SD | Rate-limiting service | Token bucket, sliding window, concurrency | ⬜ |
-| UL-02 | **Switchboard** | DEV | Feature flag service | Deterministic hashing, rollouts, SDKs | ⬜ |
-| UL-03 | **Prefix** | DSA | Autocomplete engine | Tries, prefix search, ranking | ⬜ |
-| UL-04 | **AuthLab** | SEC | Authentication security lab | Sessions, JWT, CSRF, cookies | ⬜ |
-| UL-05 | **Extractor** | AI | Document-to-JSON engine | Structured outputs, schema validation | ⬜ |
-| UL-06 | **WorkerBee** ★ | SD | Background job processor | Queues, workers, retries, DLQs | ⬜ |
-| UL-07 | **OfflineKit** | DEV | Offline-first notes | IndexedDB, service workers, sync | ⬜ |
-| UL-08 | **Pathfinder** | DSA | Pathfinding simulator | BFS, DFS, Dijkstra, A* | ⬜ |
-| UL-09 | **AccessGuard** ★ | SEC | API authorization testing lab | RBAC, IDOR, BOLA | ⬜ |
-| UL-10 | **Semantic** | AI | Semantic search engine | Embeddings, vectors, cosine similarity | ⬜ |
-| UL-11 | **CacheForge** | SD | Caching service | TTL, eviction, invalidation, stampedes | ⬜ |
-| UL-12 | **TopK** | DSA | Trending keyword engine | Heaps, hash maps, streaming | ⬜ |
-| UL-13 | **FormEngine** | DEV | Schema-driven form builder | Recursive rendering, validation | ⬜ |
+| UL-01 | **Throttle** ★ | SD | Rate-limiting service | Token bucket, sliding window, concurrency | ⬜ Planned · 0% |
+| UL-02 | **Switchboard** | DEV | Feature flag service | Deterministic hashing, rollouts, SDKs | ⬜ Planned · 0% |
+| UL-03 | **Prefix** | DSA | Autocomplete engine | Tries, prefix search, ranking | ⬜ Planned · 0% |
+| UL-04 | **AuthLab** | SEC | Authentication security lab | Sessions, JWT, CSRF, cookies | ⬜ Planned · 0% |
+| UL-05 | **Extractor** | AI | Document-to-JSON engine | Structured outputs, schema validation | ⬜ Planned · 0% |
+| UL-06 | **WorkerBee** ★ | SD | Background job processor | Queues, workers, retries, DLQs | ⬜ Planned · 0% |
+| UL-07 | **OfflineKit** | DEV | Offline-first notes | IndexedDB, service workers, sync | ⬜ Planned · 0% |
+| UL-08 | **Pathfinder** | DSA | Pathfinding simulator | BFS, DFS, Dijkstra, A* | ⬜ Planned · 0% |
+| UL-09 | **AccessGuard** ★ | SEC | API authorization testing lab | RBAC, IDOR, BOLA | ⬜ Planned · 0% |
+| UL-10 | **Semantic** | AI | Semantic search engine | Embeddings, vectors, cosine similarity | ⬜ Planned · 0% |
+| UL-11 | **CacheForge** | SD | Caching service | TTL, eviction, invalidation, stampedes | ⬜ Planned · 0% |
+| UL-12 | **TopK** | DSA | Trending keyword engine | Heaps, hash maps, streaming | ⬜ Planned · 0% |
+| UL-13 | **FormEngine** | DEV | Schema-driven form builder | Recursive rendering, validation | ⬜ Planned · 0% |
 
 ### Q2 — Applied Engineering
 
@@ -82,19 +86,19 @@ Each mission has a distinct technical objective, a seven-day timebox, and a port
 
 | ID | Project | Track | What I'll build | Core concepts | Status |
 | :-- | :-- | :--: | :-- | :-- | :--: |
-| UL-14 | **PolicyShield** | SEC | Browser security playground | CSP, CORS, XSS prevention | ⬜ |
-| UL-15 | **PayOnce** | SD | Idempotent payment simulator | Atomicity, race conditions | ⬜ |
-| UL-16 | **Recall** | AI | Document Q&A with citations | RAG, chunking, retrieval | ⬜ |
-| UL-17 | **TimeSlot** | DSA | Resource scheduling optimizer | Greedy algorithms, intervals | ⬜ |
-| UL-18 | **SyncPad** | DEV | Collaborative text editor | CRDTs, WebSockets, synchronization | ⬜ |
-| UL-19 | **FileSentinel** | SEC | Secure file upload gateway | File signatures, validation, isolation | ⬜ |
-| UL-20 | **Broadcast** | SD | Publish-subscribe event broker | Fan-out, delivery, backpressure | ⬜ |
-| UL-21 | **EvalBench** ★ | AI | LLM evaluation dashboard | Evaluation datasets, scoring, latency | ⬜ |
-| UL-22 | **DepGraph** | DSA | Dependency graph analyzer | Directed graphs, topological sort | ⬜ |
-| UL-23 | **A11yLens** | DEV | Accessibility audit dashboard | DOM analysis, automated testing | ⬜ |
-| UL-24 | **RequestGuard** | SEC | SSRF defense lab | Outbound policies, URL validation | ⬜ |
-| UL-25 | **HashRing** ★ | SD | Distributed allocation simulator | Consistent hashing, partitioning | ⬜ |
-| UL-26 | **ReviewBot** | AI | AI code reviewer | Git diffs, static analysis, context | ⬜ |
+| UL-14 | **PolicyShield** | SEC | Browser security playground | CSP, CORS, XSS prevention | ⬜ Planned · 0% |
+| UL-15 | **PayOnce** | SD | Idempotent payment simulator | Atomicity, race conditions | ⬜ Planned · 0% |
+| UL-16 | **Recall** | AI | Document Q&A with citations | RAG, chunking, retrieval | ⬜ Planned · 0% |
+| UL-17 | **TimeSlot** | DSA | Resource scheduling optimizer | Greedy algorithms, intervals | ⬜ Planned · 0% |
+| UL-18 | **SyncPad** | DEV | Collaborative text editor | CRDTs, WebSockets, synchronization | ⬜ Planned · 0% |
+| UL-19 | **FileSentinel** | SEC | Secure file upload gateway | File signatures, validation, isolation | ⬜ Planned · 0% |
+| UL-20 | **Broadcast** | SD | Publish-subscribe event broker | Fan-out, delivery, backpressure | ⬜ Planned · 0% |
+| UL-21 | **EvalBench** ★ | AI | LLM evaluation dashboard | Evaluation datasets, scoring, latency | ⬜ Planned · 0% |
+| UL-22 | **DepGraph** | DSA | Dependency graph analyzer | Directed graphs, topological sort | ⬜ Planned · 0% |
+| UL-23 | **A11yLens** | DEV | Accessibility audit dashboard | DOM analysis, automated testing | ⬜ Planned · 0% |
+| UL-24 | **RequestGuard** | SEC | SSRF defense lab | Outbound policies, URL validation | ⬜ Planned · 0% |
+| UL-25 | **HashRing** ★ | SD | Distributed allocation simulator | Consistent hashing, partitioning | ⬜ Planned · 0% |
+| UL-26 | **ReviewBot** | AI | AI code reviewer | Git diffs, static analysis, context | ⬜ Planned · 0% |
 
 ### Q3 — Advanced Engineering
 
@@ -102,19 +106,19 @@ Each mission has a distinct technical objective, a seven-day timebox, and a port
 
 | ID | Project | Track | What I'll build | Core concepts | Status |
 | :-- | :-- | :--: | :-- | :-- | :--: |
-| UL-27 | **BloomGate** | DSA | Probabilistic duplicate detector | Bloom filters, false positives | ⬜ |
-| UL-28 | **Replica** | SD | Database replication simulator | Replication lag, consistency, failover | ⬜ |
-| UL-29 | **SecretWatch** | SEC | Secret detection CLI | Entropy, Git hooks, secret management | ⬜ |
-| UL-30 | **TabSpace** | DEV | Developer workspace extension | Browser APIs, extension architecture | ⬜ |
-| UL-31 | **ToolPilot** | AI | Tool-calling assistant | Function calling, approvals, permissions | ⬜ |
-| UL-32 | **QueryCore** ★ | DSA | Mini relational query engine | Parsing, hash joins, query execution | ⬜ |
-| UL-33 | **SagaFlow** | SD | Distributed workflow simulator | Sagas, compensating transactions | ⬜ |
-| UL-34 | **TenantGuard** ★ | SEC | Multi-tenant isolation lab | Authorization, tenant boundaries | ⬜ |
-| UL-35 | **PulseSDK** | DEV | Browser performance SDK | Performance metrics, sampling, batching | ⬜ |
-| UL-36 | **PromptShield** ★ | AI | LLM security evaluation lab | Prompt injection defenses, tool restrictions | ⬜ |
-| UL-37 | **Compress** | DSA | File compression utility | Huffman coding, binary trees | ⬜ |
-| UL-38 | **IdentityLab** | SEC | OAuth/OIDC security lab | PKCE, state, nonce, validation | ⬜ |
-| UL-39 | **ModelRouter** | AI | AI API gateway | Routing, fallback, token budgets | ⬜ |
+| UL-27 | **BloomGate** | DSA | Probabilistic duplicate detector | Bloom filters, false positives | ⬜ Planned · 0% |
+| UL-28 | **Replica** | SD | Database replication simulator | Replication lag, consistency, failover | ⬜ Planned · 0% |
+| UL-29 | **SecretWatch** | SEC | Secret detection CLI | Entropy, Git hooks, secret management | ⬜ Planned · 0% |
+| UL-30 | **TabSpace** | DEV | Developer workspace extension | Browser APIs, extension architecture | ⬜ Planned · 0% |
+| UL-31 | **ToolPilot** | AI | Tool-calling assistant | Function calling, approvals, permissions | ⬜ Planned · 0% |
+| UL-32 | **QueryCore** ★ | DSA | Mini relational query engine | Parsing, hash joins, query execution | ⬜ Planned · 0% |
+| UL-33 | **SagaFlow** | SD | Distributed workflow simulator | Sagas, compensating transactions | ⬜ Planned · 0% |
+| UL-34 | **TenantGuard** ★ | SEC | Multi-tenant isolation lab | Authorization, tenant boundaries | ⬜ Planned · 0% |
+| UL-35 | **PulseSDK** | DEV | Browser performance SDK | Performance metrics, sampling, batching | ⬜ Planned · 0% |
+| UL-36 | **PromptShield** ★ | AI | LLM security evaluation lab | Prompt injection defenses, tool restrictions | ⬜ Planned · 0% |
+| UL-37 | **Compress** | DSA | File compression utility | Huffman coding, binary trees | ⬜ Planned · 0% |
+| UL-38 | **IdentityLab** | SEC | OAuth/OIDC security lab | PKCE, state, nonce, validation | ⬜ Planned · 0% |
+| UL-39 | **ModelRouter** | AI | AI API gateway | Routing, fallback, token budgets | ⬜ Planned · 0% |
 
 ### Q4 — Production Engineering
 
@@ -122,19 +126,42 @@ Each mission has a distinct technical objective, a seven-day timebox, and a port
 
 | ID | Project | Track | What I'll build | Core concepts | Status |
 | :-- | :-- | :--: | :-- | :-- | :--: |
-| UL-40 | **ContractDiff** | DEV | API contract comparison tool | OpenAPI, breaking changes | ⬜ |
-| UL-41 | **CronCluster** | SD | Durable job scheduler | Distributed locks, leases | ⬜ |
-| UL-42 | **DiffEngine** | DSA | Text difference engine | Myers diff, edit distance | ⬜ |
-| UL-43 | **SupplyGuard** | SEC | Dependency security scanner | Lockfiles, advisory data | ⬜ |
-| UL-44 | **QueryMind** | AI | Natural-language SQL interface | Text-to-SQL, read-only validation | ⬜ |
-| UL-45 | **ChunkDrop** | DEV | Resumable file transfer | Chunking, checksums, recovery | ⬜ |
-| UL-46 | **EventLedger** | SD | Event-sourced ledger | Append-only logs, replay, projections | ⬜ |
-| UL-47 | **Spatial** | DSA | Proximity search simulator | Quadtrees, spatial indexing | ⬜ |
-| UL-48 | **AuditChain** | SEC | Tamper-evident audit log | Hashing, integrity checkpoints | ⬜ |
-| UL-49 | **PatchAgent** ★ | AI | AI patch and test agent | Sandboxed tests, bounded agent loops | ⬜ |
-| UL-50 | **FrameWorker** | DEV | Video thumbnail processor | Web Workers, binary data | ⬜ |
-| UL-51 | **FaultLine** ★ | SD | Service reliability lab | Circuit breakers, retries, timeouts | ⬜ |
-| UL-52 | **Ultron Sentinel** | AI | AI incident investigation tool | Observability, evidence grounding | ⬜ |
+| UL-40 | **ContractDiff** | DEV | API contract comparison tool | OpenAPI, breaking changes | ⬜ Planned · 0% |
+| UL-41 | **CronCluster** | SD | Durable job scheduler | Distributed locks, leases | ⬜ Planned · 0% |
+| UL-42 | **DiffEngine** | DSA | Text difference engine | Myers diff, edit distance | ⬜ Planned · 0% |
+| UL-43 | **SupplyGuard** | SEC | Dependency security scanner | Lockfiles, advisory data | ⬜ Planned · 0% |
+| UL-44 | **QueryMind** | AI | Natural-language SQL interface | Text-to-SQL, read-only validation | ⬜ Planned · 0% |
+| UL-45 | **ChunkDrop** | DEV | Resumable file transfer | Chunking, checksums, recovery | ⬜ Planned · 0% |
+| UL-46 | **EventLedger** | SD | Event-sourced ledger | Append-only logs, replay, projections | ⬜ Planned · 0% |
+| UL-47 | **Spatial** | DSA | Proximity search simulator | Quadtrees, spatial indexing | ⬜ Planned · 0% |
+| UL-48 | **AuditChain** | SEC | Tamper-evident audit log | Hashing, integrity checkpoints | ⬜ Planned · 0% |
+| UL-49 | **PatchAgent** ★ | AI | AI patch and test agent | Sandboxed tests, bounded agent loops | ⬜ Planned · 0% |
+| UL-50 | **FrameWorker** | DEV | Video thumbnail processor | Web Workers, binary data | ⬜ Planned · 0% |
+| UL-51 | **FaultLine** ★ | SD | Service reliability lab | Circuit breakers, retries, timeouts | ⬜ Planned · 0% |
+| UL-52 | **Ultron Sentinel** | AI | AI incident investigation tool | Observability, evidence grounding | ⬜ Planned · 0% |
+
+## Updating progress
+
+Edit [`ultron.config.json`](ultron.config.json). Each mission has a single value:
+
+- `0` — planned
+- `1` to `99` — building (percent complete)
+- `100` — shipped
+- `"deferred"` — deferred
+
+For example, change `"UL-01 Throttle": 0` to `"UL-01 Throttle": 40` to mark Throttle 40% complete.
+
+Run locally (no dependencies; Node.js or Bun):
+
+```bash
+node scripts/update-readme.mjs
+# or: bun scripts/update-readme.mjs
+git add ultron.config.json README.md
+git commit -m "chore: update Ultron progress"
+git push
+```
+
+Alternatively, commit just the config on GitHub. The Update README workflow will regenerate the status column, shipped count, progress bar and badge on pushes to main. If CI creates a README commit, pull/rebase before your next push. Edit other README sections normally; leave the generated markers and mission IDs intact.
 
 ## Engineering workflow
 
@@ -174,6 +201,8 @@ Planned structure (folders will be added as projects begin):
 ultron-micro-projects/
 ├── README.md
 ├── LICENSE
+├── ultron.config.json        # Project progress (single source of truth)
+├── scripts/                  # README generator
 ├── .github/                  # CI and shared workflows
 ├── docs/                     # Program-level documentation
 ├── templates/                # Reusable project templates
@@ -224,7 +253,7 @@ These are tools I plan to explore; each project will use only what its problem a
 
 **Security by design.** Security labs use owned, local, intentionally vulnerable or explicitly authorized environments. Vulnerable demos are not intended for public deployment. No credentials, private data or live target information belong in this repository.
 
-**Build in public.** Completed missions will have their own documentation and release tags, such as `ul-01-v1.0.0`. The roadmap and progress indicator will be updated as projects ship.
+**Build in public.** Completed missions will have their own documentation and release tags, such as `ul-01-v1.0.0`. The roadmap status and progress indicator are generated from the progress config.
 
 ## About me
 
