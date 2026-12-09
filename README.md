@@ -230,7 +230,7 @@ These are tools I plan to explore; each project will use only what its problem a
 
 I'm **Ayush (Synax)**, a self-taught full-stack web developer from India. Ultron is my commitment to going beyond frameworks and building deeper engineering intuition through hands-on work.
 
-[GitHub](https://github.com/user-synax) · [LinkedIn](https://www.linkedin.com/in/user-synax) · [X](https://x.com/User_Synax) · [Portfolio](https://synax.me)
+[Instagram](https://instagram.com/user_synax) · [LinkedIn](https://www.linkedin.com/in/user-synax) · [X](https://x.com/User_Synax) · [Portfolio](https://synax.me)
 
 Feedback, constructive technical criticism and suggestions are welcome through [GitHub Issues](https://github.com/user-synax/ultron-micro-projects/issues).
 
