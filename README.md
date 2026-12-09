@@ -35,7 +35,7 @@ Each mission has a distinct technical objective, a seven-day timebox, and a port
 <!-- ultron:summary:start -->
 | Projects shipped | In progress | Deferred | Target practice |
 | :---: | :---: | :---: | :---: |
-| **0 / 52** | **1** | **0** | **676h** |
+| **0 / 52** | **0** | **0** | **676h** |
 
 `░░░░░░░░░░░░░░░░░░░░` **0% shipped** · 5 disciplines · 13h/week
 <!-- ultron:summary:end -->
@@ -66,7 +66,7 @@ Each mission has a distinct technical objective, a seven-day timebox, and a port
 
 | ID | Project | Track | What I'll build | Core concepts | Status |
 | :-- | :-- | :--: | :-- | :-- | :--: |
-| UL-01 | **Throttle** ★ | SD | Rate-limiting service | Token bucket, sliding window, concurrency | 🟨 Building · 99% |
+| UL-01 | **Throttle** ★ | SD | Rate-limiting service | Token bucket, sliding window, concurrency | ⬜ Planned · 0% |
 | UL-02 | **Switchboard** | DEV | Feature flag service | Deterministic hashing, rollouts, SDKs | ⬜ Planned · 0% |
 | UL-03 | **Prefix** | DSA | Autocomplete engine | Tries, prefix search, ranking | ⬜ Planned · 0% |
 | UL-04 | **AuthLab** | SEC | Authentication security lab | Sessions, JWT, CSRF, cookies | ⬜ Planned · 0% |
